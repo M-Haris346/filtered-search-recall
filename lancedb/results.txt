@@ -1,0 +1,18 @@
+  lancedb 0.42.0; rows 200,000; dims 64; k 60; IVF_PQ 256 partitions (built in 28s)
+  no filter (whole table)  recall  48.5%  <- index approximation alone
+  u_30pct   postfilter        returned  17.9/60  recall  23.8%  p50    3.2 ms
+  u_30pct   prefilter         returned  60.0/60  recall  51.8%  p50    5.5 ms
+  u_30pct   prefilter+refine  returned  60.0/60  recall  85.2%  p50   11.6 ms
+  u_30pct   prefilter+probes  returned  60.0/60  recall  48.1%  p50    5.0 ms
+  u_10pct   postfilter        returned   6.7/60  recall  10.5%  p50    3.1 ms
+  u_10pct   prefilter         returned  60.0/60  recall  52.6%  p50    5.1 ms
+  u_10pct   prefilter+refine  returned  60.0/60  recall  82.0%  p50    9.7 ms
+  u_10pct   prefilter+probes  returned  60.0/60  recall  47.6%  p50    4.4 ms
+  u_1pct    postfilter        returned   0.8/60  recall   1.3%  p50    3.1 ms
+  u_1pct    prefilter         returned  60.0/60  recall  55.9%  p50    4.5 ms
+  u_1pct    prefilter+refine  returned  60.0/60  recall  71.3%  p50    5.9 ms
+  u_1pct    prefilter+probes  returned  60.0/60  recall  49.6%  p50    4.0 ms
+  u_0.1pct  postfilter        returned   0.0/60  recall   0.0%  p50    3.0 ms
+  u_0.1pct  prefilter         returned  60.0/60  recall  55.8%  p50    4.5 ms
+  u_0.1pct  prefilter+refine  returned  60.0/60  recall  56.2%  p50    5.0 ms
+  u_0.1pct  prefilter+probes  returned  50.5/60  recall  38.7%  p50    3.8 ms

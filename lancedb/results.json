@@ -1,0 +1,121 @@
+[
+ {
+  "user": "(no filter)",
+  "style": "index only",
+  "returned": 60,
+  "recall_pct": 48.50000000000001,
+  "p50_ms": null
+ },
+ {
+  "user": "u_30pct",
+  "style": "postfilter",
+  "returned": 17.95,
+  "recall_pct": 23.75,
+  "p50_ms": 3.1947219999892695
+ },
+ {
+  "user": "u_30pct",
+  "style": "prefilter",
+  "returned": 60,
+  "recall_pct": 51.83333333333333,
+  "p50_ms": 5.502179500126658
+ },
+ {
+  "user": "u_30pct",
+  "style": "prefilter+refine",
+  "returned": 60,
+  "recall_pct": 85.16666666666667,
+  "p50_ms": 11.571458999924289
+ },
+ {
+  "user": "u_30pct",
+  "style": "prefilter+probes",
+  "returned": 60,
+  "recall_pct": 48.083333333333336,
+  "p50_ms": 4.992963000063355
+ },
+ {
+  "user": "u_10pct",
+  "style": "postfilter",
+  "returned": 6.65,
+  "recall_pct": 10.5,
+  "p50_ms": 3.116711499956182
+ },
+ {
+  "user": "u_10pct",
+  "style": "prefilter",
+  "returned": 60,
+  "recall_pct": 52.583333333333336,
+  "p50_ms": 5.1439974999993865
+ },
+ {
+  "user": "u_10pct",
+  "style": "prefilter+refine",
+  "returned": 60,
+  "recall_pct": 82.0,
+  "p50_ms": 9.652624499949525
+ },
+ {
+  "user": "u_10pct",
+  "style": "prefilter+probes",
+  "returned": 60,
+  "recall_pct": 47.583333333333336,
+  "p50_ms": 4.390386500062959
+ },
+ {
+  "user": "u_1pct",
+  "style": "postfilter",
+  "returned": 0.8,
+  "recall_pct": 1.3333333333333335,
+  "p50_ms": 3.0540004999011217
+ },
+ {
+  "user": "u_1pct",
+  "style": "prefilter",
+  "returned": 60,
+  "recall_pct": 55.91666666666667,
+  "p50_ms": 4.530728000077033
+ },
+ {
+  "user": "u_1pct",
+  "style": "prefilter+refine",
+  "returned": 60,
+  "recall_pct": 71.33333333333334,
+  "p50_ms": 5.883064499926149
+ },
+ {
+  "user": "u_1pct",
+  "style": "prefilter+probes",
+  "returned": 60,
+  "recall_pct": 49.583333333333336,
+  "p50_ms": 4.039017500076625
+ },
+ {
+  "user": "u_0.1pct",
+  "style": "postfilter",
+  "returned": 0,
+  "recall_pct": 0.0,
+  "p50_ms": 3.0172845000606685
+ },
+ {
+  "user": "u_0.1pct",
+  "style": "prefilter",
+  "returned": 60,
+  "recall_pct": 55.833333333333336,
+  "p50_ms": 4.484728000079485
+ },
+ {
+  "user": "u_0.1pct",
+  "style": "prefilter+refine",
+  "returned": 60,
+  "recall_pct": 56.166666666666664,
+  "p50_ms": 4.995933499913008
+ },
+ {
+  "user": "u_0.1pct",
+  "style": "prefilter+probes",
+  "returned": 50.55,
+  "recall_pct": 38.666666666666664,
+  "p50_ms": 3.771965499936414
+ }
+]

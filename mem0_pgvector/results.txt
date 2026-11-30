@@ -1,0 +1,24 @@
+pgvector 0.8.1; rows 200,000; dims 64; top_k 60; queries/user 20
+
+main       u_30pct   returned  15.2/60  recall  23.0%  p50    8.1 ms
+main       u_10pct   returned   4.0/60  recall   6.7%  p50    7.2 ms
+main       u_1pct    returned   0.3/60  recall   0.5%  p50    6.5 ms
+main       u_0.1pct  returned   0.0/60  recall   0.0%  p50    7.3 ms
+
+pr7607     u_30pct   returned  23.5/60  recall  32.8%  p50    7.9 ms
+pr7607     u_10pct   returned   7.0/60  recall  11.7%  p50    3.4 ms
+pr7607     u_1pct    returned  36.3/60  recall  60.5%  p50    2.2 ms
+pr7607     u_0.1pct  returned  60.0/60  recall 100.0%  p50    1.0 ms
+
+[pr7607+it] loaded in 382s
+pr7607+it  u_30pct   returned  60.0/60  recall  32.8%  p50   13.5 ms
+pr7607+it  u_10pct   returned  60.0/60  recall  34.8%  p50   20.0 ms
+pr7607+it  u_1pct    returned  60.0/60  recall  75.1%  p50   19.8 ms
+pr7607+it  u_0.1pct  returned  60.0/60  recall 100.0%  p50    1.1 ms
+
+ef_search  64  no filter             recall  33.1%
+ef_search  64  u_10pct + iterative   recall  34.6%
+ef_search 200  no filter             recall  59.8%
+ef_search 200  u_10pct + iterative   recall  48.6%
+ef_search 400  no filter             recall  78.0%
+ef_search 400  u_10pct + iterative   recall  63.5%

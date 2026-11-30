@@ -1,0 +1,7 @@
+# Versions used for the published results (Python 3.13)
+numpy==2.5.5
+psycopg[binary]==3.3.9
+psycopg-pool==3.3.3
+lancedb==0.42.0
+pyarrow==26.0.1
+pandas==3.1.1
